@@ -1,16 +1,21 @@
-## Hi there 👋
+# Infodeporte — prototipo de página principal
 
-<!--
-**deporteinfo/Deporteinfo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Cómo verlo
+Abre `index.html` en un navegador moderno. No necesita instalación ni servidor.
 
-Here are some ideas to get you started:
+## Qué incluye
+- Diseño adaptable a móvil y ordenador.
+- Identidad visual lima + turquesa, con lavanda como acento IA.
+- Navegación por secciones y filtros de deporte.
+- Búsqueda en los encuentros de demostración.
+- Modales de análisis y presentación de Infodeporte AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Importante
+Es un prototipo frontend. Los partidos, equipos, cifras y porcentajes de muestra son ficticios/ilustrativos. Todavía no incluye backend, usuarios, pagos, proveedor de datos deportivos ni un motor de predicción real.
+
+## Siguiente fase
+1. Elegir y conectar un proveedor de datos deportivos.
+2. Diseñar el modelo de datos y el backend.
+3. Implementar análisis estadístico reproducible y registro de pronósticos.
+4. Añadir autenticación, favoritos y suscripción Premium.
+5. Desplegar la web y conectar un dominio.
